@@ -6,8 +6,8 @@ class Solution(object):
         :rtype: int
         """
         count=0
-        for i in range(len(words)):
+        for word in words:
 
-            if s.startswith(words[i]):
+            if word==s[:len(word)]:
                     count+=1
         return count
