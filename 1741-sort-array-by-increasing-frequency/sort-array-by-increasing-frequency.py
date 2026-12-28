@@ -10,4 +10,4 @@ class Solution(object):
                 d[num]=1
             else:
                 d[num]+=1
-        return sorted(sorted(nums,reverse=True),key=lambda  x: d[x])
+        return sorted(sorted(nums,reverse=True),key=nums.count)
