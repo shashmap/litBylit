@@ -1,0 +1,1 @@
+<h2>sum-of-compatible-numbers-in-range-i Notes</h2><hr>[ Countdown 40m, actual time taken: 11m 26s ]
