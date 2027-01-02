@@ -4,18 +4,16 @@ class Solution(object):
         :type operations: List[str]
         :rtype: int
         """
-        stack =[]
-        s=0
+        record = []
+
         for op in operations:
-            if op=="C":
-                s-=stack.pop()
-            elif op=='D':
-                stack.append(2*stack[-1])
-                s+=stack[-1]
-            elif op == "+":
-                stack.append(stack[-1] + stack[-2])
-                s += stack[-1]
+            if op == "+":
+                record.append(record[-1] + record[-2])
+            elif op == "D":
+                record.append(2 * record[-1])
+            elif op == "C":
+                record.pop()
             else:
-                stack.append(int(op))
-                s += stack[-1]
-        return s
+                record.append(int(op))
+
+        return sum(record)
